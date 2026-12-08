@@ -1,0 +1,67 @@
+/* code blocks: a terminal window look */
+
+.code {
+  margin: 1rem 0;
+  border: 1px solid var(--term-border);
+  border-radius: var(--radius);
+  background: var(--term-bg);
+  overflow: hidden;
+}
+
+.code .code-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.8rem;
+  background: var(--bg-raised);
+  border-bottom: 1px solid var(--term-border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.code .code-bar .lang { text-transform: uppercase; letter-spacing: 0.08em; }
+.code .code-bar .prompt {
+  color: var(--accent);
+  font-weight: 700;
+}
+.code .copy {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.1rem 0.3rem;
+  border-radius: 5px;
+}
+.code .copy:hover { color: var(--text); background: var(--bg-inset); }
+
+.code pre {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.code pre .ln { color: var(--muted); user-select: none; }
+.code pre .cmt { color: #7d8590; font-style: italic; }
+html[data-theme='light'] .code pre .cmt { color: #8a94a0; }
+.code pre .str { color: var(--green); }
+.code pre .cmd { color: var(--blue); font-weight: 600; }
+.code pre .flag { color: var(--yellow); }
+.code pre .err { color: var(--accent); }
+.code pre .out { color: var(--muted); }
+
+/* inline code */
+.lesson code, .check code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--bg-inset);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 0.08em 0.35em;
+}
+.code code, .code pre { background: transparent; border: none; padding: 0; }
